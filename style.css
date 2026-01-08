@@ -1,0 +1,224 @@
+/* styles.css - CSS file for Garbage Recycling Quiz */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f0f8ff;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    border-bottom: 4px solid #3498db;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #3498db;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #2c3e50;
+    margin-top: 15px;
+}
+
+#progress {
+    text-align: center;
+    background: #ecf0f1;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+#home {
+    display: block;
+}
+
+#home > div {
+    background: #e8f5e8;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #27ae60;
+}
+
+#home p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+#home ul {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+#home ul li {
+    margin: 8px 0;
+}
+
+.start-button {
+    display: block;
+    margin: 40px auto;
+    background: #27ae60;
+    color: white;
+    padding: 20px 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.start-button:hover {
+    background: #229954;
+}
+
+#mod1, #mod2, #mod3, #mod4 {
+    display: none;
+}
+
+.question-card {
+    background: #fff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.question-card h3 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.question-card button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    background: #ecf0f1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.question-card button:hover {
+    background: #d5dbdb;
+    transform: translateX(5px);
+}
+
+.question-card button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.feedback {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.feedback-correct {
+    background: #d4edda;
+    color: #155724;
+}
+
+.feedback-incorrect {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.unlock-button {
+    display: block;
+    margin: 30px auto;
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: not-allowed;
+    font-weight: bold;
+    background: #ccc;
+    color: #666;
+    transition: 0.3s;
+}
+
+.unlock-button:not(:disabled) {
+    background: #27ae60;
+    color: white;
+    cursor: pointer;
+}
+
+.unlock-button:not(:disabled):hover {
+    background: #229954;
+}
+
+.completion {
+    text-align: center;
+    margin-top: 30px;
+    background: #d4edda;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.completion h2 {
+    color: #155724;
+    border: none;
+}
+
+.completion p {
+    font-size: 18px;
+    color: #155724;
+}
+
+.completion button {
+    background: #155724;
+    color: white;
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.completion button:hover {
+    background: #0f3d1a;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 1.5em;
+        padding: 10px;
+    }
+    
+    .question-card {
+        padding: 15px;
+    }
+    
+    .question-card button {
+        padding: 10px;
+        font-size: 14px;
+    }
+}
